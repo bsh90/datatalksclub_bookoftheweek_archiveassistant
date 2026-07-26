@@ -1,0 +1,25 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8501:8501" # Only if using Streamlit
+    volumes:
+      - ./data:/data
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3000:3000"
+    environment:
+      GF_INSTALL_PLUGINS: frser-sqlite-datasource
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - grafana-plugins:/var/lib/grafana/plugins
+      - ./data/traces.db:/var/lib/grafana/traces.db
+      - ./data/feedback.db:/var/lib/grafana/feedback.db
+
+volumes:
+  grafana-data:
+  grafana-plugins:

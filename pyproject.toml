@@ -1,0 +1,17 @@
+[project]
+name = "datatalksclub-bookoftheweek-archivesystem"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "minsearch>=0.2.0",
+    "openai>=2.47.0",
+    "opentelemetry-api>=1.44.0",
+    "opentelemetry-sdk>=1.44.0",
+    "pandas>=3.0.3",
+    "pydantic>=2.13.4",
+    "streamlit>=1.60.0",
+    "typing>=3.10.0.0",
+]
