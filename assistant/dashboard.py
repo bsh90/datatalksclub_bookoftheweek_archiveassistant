@@ -3,8 +3,8 @@ from rag_assistant import RAGTraced
 from evaluator import Evaluator
 from db_feedback import FeebackCollector
 
-assistant = RAGTraced(model='nvidia/nemotron-3-ultra-550b-a55b:free')
-evaluator = Evaluator(model='nvidia/nemotron-3-ultra-550b-a55b:free')
+assistant = RAGTraced()
+evaluator = Evaluator()
 
 st.markdown("### Data Talks Club")
 st.markdown("# Book Archive Assistant")
