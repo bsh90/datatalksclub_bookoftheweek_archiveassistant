@@ -56,7 +56,7 @@ Inside the cloned project directory, create a .env file and add your OpenRouter 
 
 OPENROUTER_API_KEY=your_api_key
 
-If you use a different LLM provider, update the client configuration in evaluator.py and rag_assistant.py accordingly.
+If you use a different LLM provider, update the client configuration in evaluator.py, rag_assistant.py and dashboard.py(the model fields) accordingly.
 
 Once Docker, Docker Compose, and the project are set up, start the application by running:
 
@@ -140,7 +140,7 @@ In the Query section, select the traces data source. From the visualization opti
     ORDER BY time;
 
 
-To stop the application, press Ctrl + C in the terminal where Docker Compose is running. Then, run the following command to shut down and remove the containers:
+To stop the application, press <b>Ctrl + C</b> in the terminal where Docker Compose is running. Then, run the following command to shut down and remove the containers:
 
     docker compose down
 
@@ -169,5 +169,19 @@ You can provide feedback on the answer by selecting a +1 (thumbs up) or -1 (thum
 Finally, open the monitoring dashboard to view how the system metrics and graphs have changed based on your recent activity. 
 
 ![picture of monitoring example](./images/monitoring-example.png)
+
+---
+
+<h3>Troubleshooting</h3>
+
+If you encounter any errors, stop the application by pressing <b>Ctrl + C</b> and run:
+
+    docker compose down
+
+Then restart the application with:
+
+    docker compose up --build
+
+If the issue persists, contact <b>@B Sh</b> on the DataTalks.Club Slack workspace or use the member ID: <b>U0BCX73U324</b>.
 
 ---
