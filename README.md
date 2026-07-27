@@ -98,7 +98,7 @@ In the Query section, select the traces data source. From the visualization opti
     GROUP BY time
     ORDER BY time;
 
-<h4>Reqest Volumn Panel</h4>
+<h4>Request Volume Panel</h4>
 
     SELECT
     strftime('%Y-%m-%dT%H:%M:%SZ', start_time / 1000000000, 'unixepoch') AS time,
